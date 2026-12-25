@@ -249,7 +249,3 @@ B.Tech Computer Science Engineering
 Machine Learning | Artificial Intelligence | Data Science
 
 ---
-
-## License
-
-This project is licensed under the MIT License.
